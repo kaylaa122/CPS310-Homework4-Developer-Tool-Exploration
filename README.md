@@ -92,3 +92,24 @@ Removed task: "Review Git commands"
 ## Version Control
 
 TaskTrack uses Git for local version control and GitHub as its remote repository. Developers create a `commit` to record a meaningful project change, `push` local commits to GitHub, and `pull` remote changes into the local repository.
+
+
+## Developer tools
+This project uses two developer tools to improve code quality and testing.
+Ruff – Code Quality
+Ruff checks the Python code for common errors, unused imports, and style issues.
+
+## To run Ruff
+python -m ruff check .
+Ruff was used to identify and automatically fix a code issue. A final check confirmed that all checks passed.
+pytest-cov – Testing and Code Coverage
+pytest-cov measures how much of the program is tested by the automated tests.
+
+To run the tests with coverage:
+python -m pytest -v --cov=tasktrack --cov-report=term-missing
+
+The project has 11 passing tests and achieved 73% code coverage.
+Configuration
+Ruff settings are stored in pyproject.toml.
+The automated tests are located in test_tasktrack.py.
+For more information about the tools, see TOOLS.md.
