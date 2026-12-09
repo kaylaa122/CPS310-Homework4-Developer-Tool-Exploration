@@ -108,7 +108,7 @@ pytest-cov measures how much of the program is tested by the automated tests.
 To run the tests with coverage:
 python -m pytest -v --cov=tasktrack --cov-report=term-missing
 
-The project has 11 passing tests and achieved 73% code coverage.
+The project has 14 passing tests and achieved 94% code coverage 
 Configuration
 Ruff settings are stored in pyproject.toml.
 The automated tests are located in test_tasktrack.py.
